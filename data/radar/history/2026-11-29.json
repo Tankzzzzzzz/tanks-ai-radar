@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T04:33:16+00:00",
+  "generated_at": "2026-11-29T20:25:26+00:00",
   "github": {
-    "fetched_at": "2026-11-29T04:33:17+00:00",
+    "fetched_at": "2026-11-29T20:25:27+00:00",
     "url": "https://github.com/trending?since=daily",
     "items": [
       {
@@ -9,9 +9,9 @@
         "name": "Claude-BugHunter",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "stars_today": 1367,
-        "stars": 27497,
-        "forks": 2854,
+        "stars_today": 1219,
+        "stars": 28379,
+        "forks": 2936,
         "language": "Python",
         "source": "trending",
         "trending_rank": 1,
@@ -19,41 +19,41 @@
         "description_zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。"
       },
       {
-        "repo": "mjmirza/app-store-compliance",
-        "name": "app-store-compliance",
-        "url": "https://github.com/mjmirza/app-store-compliance",
-        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-        "stars_today": 908,
-        "stars": 8714,
-        "forks": 699,
-        "language": "Shell",
-        "source": "trending",
-        "trending_rank": 12,
-        "rank": 2,
-        "description_zh": "避免常见的 App Store 和 Google Play 拒绝。开放的剧本和提交前保护，包含 128 个记录的拒绝模式和修复、隐私清单和数据安全检查、117 个跟踪的截止日期（欧盟AI法案、DSA、COPPA、年龄法）以及AI编程智能体的技能。"
-      },
-      {
         "repo": "obra/superpowers",
         "name": "superpowers",
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars_today": 819,
-        "stars": 329250,
-        "forks": 29298,
+        "stars_today": 825,
+        "stars": 329775,
+        "forks": 29373,
         "language": "Shell",
         "source": "trending",
         "trending_rank": 2,
-        "rank": 3,
+        "rank": 2,
         "description_zh": "有效的智能体技能框架和软件开发方法。"
+      },
+      {
+        "repo": "mjmirza/app-store-compliance",
+        "name": "app-store-compliance",
+        "url": "https://github.com/mjmirza/app-store-compliance",
+        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "stars_today": 717,
+        "stars": 9105,
+        "forks": 746,
+        "language": "Shell",
+        "source": "trending",
+        "trending_rank": 12,
+        "rank": 3,
+        "description_zh": "避免常见的 App Store 和 Google Play 拒绝。开放的剧本和提交前保护，包含 128 个记录的拒绝模式和修复、隐私清单和数据安全检查、117 个跟踪的截止日期（欧盟AI法案、DSA、COPPA、年龄法）以及AI编程智能体的技能。"
       },
       {
         "repo": "firecrawl/firecrawl",
         "name": "firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "stars_today": 717,
-        "stars": 212405,
-        "forks": 11234,
+        "stars_today": 657,
+        "stars": 212865,
+        "forks": 11293,
         "language": "TypeScript",
         "source": "trending",
         "trending_rank": 6,
@@ -65,9 +65,9 @@
         "name": "CLI-Anything",
         "url": "https://github.com/HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "stars_today": 561,
-        "stars": 67651,
-        "forks": 6247,
+        "stars_today": 617,
+        "stars": 68094,
+        "forks": 6313,
         "language": "Python",
         "source": "trending",
         "trending_rank": 3,
@@ -75,41 +75,41 @@
         "description_zh": "“CLI-Anything：使所有软件智能体原生”--CLI-Hub：https://clianything.cc/"
       },
       {
-        "repo": "mvanhorn/last30days-skill",
-        "name": "last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "stars_today": 513,
-        "stars": 76943,
-        "forks": 6884,
-        "language": "Python",
-        "source": "trending",
-        "trending_rank": 10,
-        "rank": 6,
-        "description_zh": "AI 智能体技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要"
-      },
-      {
         "repo": "zhouxiaoka/autoclip",
         "name": "autoclip",
         "url": "https://github.com/zhouxiaoka/autoclip",
         "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-        "stars_today": 513,
-        "stars": 18223,
-        "forks": 2592,
+        "stars_today": 559,
+        "stars": 18581,
+        "forks": 2663,
         "language": "Python",
         "source": "trending",
         "trending_rank": 16,
-        "rank": 7,
+        "rank": 6,
         "description_zh": "AutoClip｜开源OpusClip替代方案——本地优先AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。开源AI视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，改装抖音、小红书、TikTok、Reels与YouTube Shorts。"
+      },
+      {
+        "repo": "mvanhorn/last30days-skill",
+        "name": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "stars_today": 556,
+        "stars": 77375,
+        "forks": 6947,
+        "language": "Python",
+        "source": "trending",
+        "trending_rank": 10,
+        "rank": 7,
+        "description_zh": "AI 智能体技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要"
       },
       {
         "repo": "cathrynlavery/diagram-design",
         "name": "diagram-design",
         "url": "https://github.com/cathrynlavery/diagram-design",
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "stars_today": 495,
-        "stars": 75021,
-        "forks": 5114,
+        "stars_today": 532,
+        "stars": 75395,
+        "forks": 5168,
         "language": "HTML",
         "source": "trending",
         "trending_rank": 9,
@@ -121,9 +121,9 @@
         "name": "minimind",
         "url": "https://github.com/jingyaogong/minimind",
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "stars_today": 395,
-        "stars": 72626,
-        "forks": 9541,
+        "stars_today": 355,
+        "stars": 72927,
+        "forks": 9611,
         "language": "Python",
         "source": "trending",
         "trending_rank": 4,
@@ -135,9 +135,9 @@
         "name": "stitch-skills",
         "url": "https://github.com/google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-        "stars_today": 293,
-        "stars": 13952,
-        "forks": 1708,
+        "stars_today": 329,
+        "stars": 14224,
+        "forks": 1748,
         "language": "TypeScript",
         "source": "trending",
         "trending_rank": 11,
@@ -149,9 +149,9 @@
         "name": "opensre",
         "url": "https://github.com/Tracer-Cloud/opensre",
         "description": "The open-source agent for CI/CD reliability.",
-        "stars_today": 272,
-        "stars": 16463,
-        "forks": 2229,
+        "stars_today": 308,
+        "stars": 16658,
+        "forks": 2262,
         "language": "Python",
         "source": "trending",
         "trending_rank": 13,
@@ -163,9 +163,9 @@
         "name": "openvino",
         "url": "https://github.com/openvinotoolkit/openvino",
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "stars_today": 113,
-        "stars": 13058,
-        "forks": 3872,
+        "stars_today": 100,
+        "stars": 13142,
+        "forks": 3910,
         "language": "C++",
         "source": "trending",
         "trending_rank": 8,
@@ -176,7 +176,7 @@
     "note": "今日 Star 为 GitHub 官方趋势页面口径；搜索兜底为中 Star AI 项目。"
   },
   "openrouter": {
-    "fetched_at": "2026-11-29T04:33:17+00:00",
+    "fetched_at": "2026-11-29T20:25:28+00:00",
     "url": "https://openrouter.ai/rankings",
     "items": [
       {
@@ -198,9 +198,9 @@
         "requests_day": 14240199,
         "share_day": 23.47,
         "rank_week": 3,
-        "tokens_week": 11838266030478,
+        "tokens_week": 13045849557704,
         "rank_month": 4,
-        "tokens_month": 46363038777673,
+        "tokens_month": 47570627426855,
         "rank_delta_week": 0,
         "rank_delta_month": 1,
         "description_zh": "Claude Code 是 Anthropic 的智能体编码工具，可以读取整个代码库、计划和执行跨文件的更改、运行测试以及迭代故障，所有这些都来自自然语言提示。"
@@ -225,9 +225,9 @@
         "requests_day": 15402434,
         "share_day": 23.46,
         "rank_week": 4,
-        "tokens_week": 13598312658765,
+        "tokens_week": 14758727693936,
         "rank_month": 3,
-        "tokens_month": 56552223393040,
+        "tokens_month": 57712642022409,
         "rank_delta_week": 0,
         "rank_delta_month": -1,
         "description_zh": "Hermes Agent 是 Nous Research 开发的一款开源、自我改进的 AI 智能体，它可以跨会话持续运行内存，并根据经验构建可重用的技能。它配备了 40 多个内置工具，包括网络搜索、浏览器自动化和视觉，以及计划的自动化和子智能体。"
@@ -252,9 +252,9 @@
         "requests_day": 9780233,
         "share_day": 14.76,
         "rank_week": 5,
-        "tokens_week": 7995201981053,
+        "tokens_week": 8775294204276,
         "rank_month": 5,
-        "tokens_month": 29333648261993,
+        "tokens_month": 30113743610423,
         "rank_delta_week": 0,
         "rank_delta_month": 0,
         "description_zh": "Kilo Code 是一款开源 AI 编程智能体，可跨 VS Code、JetBrains 和 CLI 运行，帮助开发人员通过智能体工作流程更快地交付代码。"
@@ -278,9 +278,9 @@
         "requests_day": 10014368,
         "share_day": 9.79,
         "rank_week": 6,
-        "tokens_week": 6500421609305,
+        "tokens_week": 6923463640296,
         "rank_month": 6,
-        "tokens_month": 21097752444263,
+        "tokens_month": 21520796301017,
         "rank_delta_week": 0,
         "rank_delta_month": 0,
         "description_zh": "编程智能体有很多，但这一款是您的。"
@@ -304,9 +304,9 @@
         "requests_day": 4419062,
         "share_day": 4.7,
         "rank_week": 8,
-        "tokens_week": 3202134129870,
+        "tokens_week": 3421356607554,
         "rank_month": 7,
-        "tokens_month": 13318575520905,
+        "tokens_month": 13537799141279,
         "rank_delta_week": 0,
         "rank_delta_month": -1,
         "description_zh": "帮助您构建和发布 AI 的编程智能体"
@@ -330,9 +330,9 @@
         "requests_day": 2500134,
         "share_day": 3.58,
         "rank_week": 12,
-        "tokens_week": 2106926340794,
+        "tokens_week": 2241876702233,
         "rank_month": 11,
-        "tokens_month": 10293823159107,
+        "tokens_month": 10428773580802,
         "rank_delta_week": 3,
         "rank_delta_month": 2
       },
@@ -353,9 +353,9 @@
         "requests_day": 1617052,
         "share_day": 3.52,
         "rank_week": 9,
-        "tokens_week": 2580206268840,
+        "tokens_week": 2765712165900,
         "rank_month": 12,
-        "tokens_month": 9951267483597,
+        "tokens_month": 10136774160617,
         "rank_delta_week": -1,
         "rank_delta_month": 2
       },
@@ -379,9 +379,9 @@
         "requests_day": 2244278,
         "share_day": 2.78,
         "rank_week": 13,
-        "tokens_week": 1723257329953,
+        "tokens_week": 1853872718499,
         "rank_month": 8,
-        "tokens_month": 12816378587692,
+        "tokens_month": 12946994160538,
         "rank_delta_week": 2,
         "rank_delta_month": -3,
         "description_zh": "OpenClaw 是一个开源AI 智能体，它连接到您的消息应用程序并代表您采取实际行动，从运行命令和浏览网页到管理文件和发送电子邮件。"
@@ -405,9 +405,9 @@
         "requests_day": 2078085,
         "share_day": 2.73,
         "rank_week": 11,
-        "tokens_week": 2341781556630,
+        "tokens_week": 2478311693033,
         "rank_month": 10,
-        "tokens_month": 10371686452325,
+        "tokens_month": 10508217230754,
         "rank_delta_week": -1,
         "rank_delta_month": -2,
         "description_zh": "开源 AI 黑客可以查找并验证代码、API 和基础设施中的漏洞，并开放修复 PR。"
@@ -431,9 +431,9 @@
         "requests_day": 1442004,
         "share_day": 2.25,
         "rank_week": 14,
-        "tokens_week": 1081980559101,
+        "tokens_week": 1163686155489,
         "rank_month": 15,
-        "tokens_month": 4016568649259,
+        "tokens_month": 4098274372515,
         "rank_delta_week": 1,
         "rank_delta_month": 2,
         "description_zh": "AI编程智能体，可以运行命令、浏览网页、调用APIs"
@@ -456,12 +456,12 @@
         "tokens_day": 124540078878,
         "requests_day": 1581730,
         "share_day": 1.71,
-        "rank_week": 16,
-        "tokens_week": 825929816518,
-        "rank_month": 18,
-        "tokens_month": 3069876370614,
-        "rank_delta_week": 2,
-        "rank_delta_month": 4,
+        "rank_week": 15,
+        "tokens_week": 907256260412,
+        "rank_month": 17,
+        "tokens_month": 3151203442972,
+        "rank_delta_week": 1,
+        "rank_delta_month": 3,
         "description_zh": "AI冒险。与您最喜欢的角色一起旅行"
       },
       {
@@ -483,9 +483,9 @@
         "requests_day": 10347819,
         "share_day": 1.2,
         "rank_week": 10,
-        "tokens_week": 2388378802459,
+        "tokens_week": 2482368158645,
         "rank_month": 13,
-        "tokens_month": 9084670634644,
+        "tokens_month": 9178660762824,
         "rank_delta_week": -6,
         "rank_delta_month": -3,
         "description_zh": "AI应用程序的控制面板"
@@ -507,9 +507,9 @@
         "requests_day": 832502,
         "share_day": 0.91,
         "rank_week": 23,
-        "tokens_week": 461891513316,
+        "tokens_week": 513962087087,
         "rank_month": 19,
-        "tokens_month": 2735546885268,
+        "tokens_month": 2787617609640,
         "rank_delta_week": 4,
         "rank_delta_month": 0,
         "description_zh": "强大的编码模型，由广告资助"
@@ -535,9 +535,9 @@
         "requests_day": 399398,
         "share_day": 0.84,
         "rank_week": 24,
-        "tokens_week": 458495346732,
+        "tokens_week": 489089070836,
         "rank_month": 22,
-        "tokens_month": 2271501909660,
+        "tokens_month": 2302095670817,
         "rank_delta_week": 3,
         "rank_delta_month": 1
       },
@@ -558,9 +558,9 @@
         "requests_day": 906774,
         "share_day": 0.83,
         "rank_week": 21,
-        "tokens_week": 515235605692,
+        "tokens_week": 547728590525,
         "rank_month": 25,
-        "tokens_month": 2057600407436,
+        "tokens_month": 2090093424848,
         "rank_delta_week": -1,
         "rank_delta_month": 3
       },
@@ -603,11 +603,11 @@
         "tokens_day": 57506882236,
         "requests_day": 1032100,
         "share_day": 0.79,
-        "rank_week": 26,
-        "tokens_week": 423488061226,
+        "rank_week": 25,
+        "tokens_week": 466330493838,
         "rank_month": null,
         "tokens_month": null,
-        "rank_delta_week": 2,
+        "rank_delta_week": 1,
         "description_zh": "Nous Research 是一个专注于推进开源AI的AI研究团队。"
       },
       {
@@ -675,20 +675,48 @@
         "tokens_day": 43692486786,
         "requests_day": 288243,
         "share_day": 0.6,
-        "rank_week": null,
-        "tokens_week": null,
-        "rank_month": 29,
-        "tokens_month": 1533594289665,
-        "rank_delta_month": 2
+        "rank_week": 30,
+        "tokens_week": 341327994862,
+        "rank_month": 28,
+        "tokens_month": 1566321250554,
+        "rank_delta_week": 3,
+        "rank_delta_month": 1
       }
     ],
     "total_tokens_day": 7284913741508,
     "note": "OpenRouter 应用调用量来自公开榜单页面；仅覆盖通过 OpenRouter 路由的调用，不代表公司总营收。"
   },
   "producthunt": {
-    "fetched_at": "2026-11-29T04:33:17+00:00",
+    "fetched_at": "2026-11-29T20:25:28+00:00",
     "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
     "items": [
+      {
+        "name": "Scholar Search by Context.dev",
+        "title": "Scholar Search by Context.dev",
+        "tagline": "Find research papers from what you half remember",
+        "url": "https://www.producthunt.com/products/context-dev",
+        "published": "2026-11-28T19:57:43-08:00",
+        "author": "Ely",
+        "tagline_zh": "从您半记得的内容中查找研究论文"
+      },
+      {
+        "name": "Skillland",
+        "title": "Skillland",
+        "tagline": "Agent skills, scored before you install them",
+        "url": "https://www.producthunt.com/products/skillland",
+        "published": "2026-11-28T11:43:36-08:00",
+        "author": "Evgeniy",
+        "tagline_zh": "智能体技能，在安装之前就已评分"
+      },
+      {
+        "name": "Munito AI",
+        "title": "Munito AI",
+        "tagline": "EU inference API for open models, private by default",
+        "url": "https://www.producthunt.com/products/munito-ai",
+        "published": "2026-11-27T14:38:15-08:00",
+        "author": "Nico Lumma",
+        "tagline_zh": "EU inference API 用于开源模型，默认私有"
+      },
       {
         "name": "OpenCrawl",
         "title": "OpenCrawl",
@@ -778,6 +806,15 @@
         "published": "2026-11-26T11:18:34-08:00",
         "author": "Nirav Suthar",
         "tagline_zh": "为 YouTube 创作者提供 AI 评论、标题和缩略图"
+      },
+      {
+        "name": "Voice Cursor",
+        "title": "Voice Cursor",
+        "tagline": "Speak to your computer. It handles the rest",
+        "url": "https://www.producthunt.com/products/voice-cursor",
+        "published": "2026-11-26T03:18:18-08:00",
+        "author": "Zac Zuo",
+        "tagline_zh": "对你的电脑说话。它处理其余的事情"
       },
       {
         "name": "Contral",
@@ -879,15 +916,6 @@
         "tagline_zh": "在您自己的 Cloudflare 帐户中进行开源实时聊天"
       },
       {
-        "name": "DeskFleet",
-        "title": "DeskFleet",
-        "tagline": "Run coding agents together across your team’s machines",
-        "url": "https://www.producthunt.com/products/deskfleet",
-        "published": "2026-11-25T09:17:28-08:00",
-        "author": "Delton",
-        "tagline_zh": "在团队的机器上一起运行编程智能体"
-      },
-      {
         "name": "iwantmy.app",
         "title": "iwantmy.app",
         "tagline": "Describe a mobile app in chat and open it on your phone",
@@ -895,15 +923,6 @@
         "published": "2026-11-25T09:00:47-08:00",
         "author": "Zoltan Kempf-Krasznai",
         "tagline_zh": "在聊天中描述移动应用程序并在手机上打开它"
-      },
-      {
-        "name": "Antipode",
-        "title": "Antipode",
-        "tagline": "Share your unused Claude Code limits without breaking ToS",
-        "url": "https://www.producthunt.com/products/antipode",
-        "published": "2026-11-25T08:53:32-08:00",
-        "author": "Elior Pommier",
-        "tagline_zh": "在不违反 ToS 的情况下分享您未使用的 Claude Code 限制"
       },
       {
         "name": "Flurra",
@@ -922,15 +941,6 @@
         "published": "2026-11-25T07:15:16-08:00",
         "author": "Gian Luca Partengo",
         "tagline_zh": "直接在 Mac 上检查 AI 智能体所做的工作"
-      },
-      {
-        "name": "Monton",
-        "title": "Monton",
-        "tagline": "AI agents that do your agency's busywork",
-        "url": "https://www.producthunt.com/products/monton",
-        "published": "2026-11-25T05:32:15-08:00",
-        "author": "Miguel Carruego",
-        "tagline_zh": "AI 智能体可以完成您机构的繁琐工作"
       },
       {
         "name": "NEXUS",
@@ -978,15 +988,6 @@
         "tagline_zh": "私人电子邮件将需要您的人放在第一位"
       },
       {
-        "name": "Mime",
-        "title": "Mime",
-        "tagline": "Silent dictation: mouth the words and it types them",
-        "url": "https://www.producthunt.com/products/mime",
-        "published": "2026-11-24T23:22:06-08:00",
-        "author": "Mohammad Jihad",
-        "tagline_zh": "无声听写：用嘴说出单词并输入它们"
-      },
-      {
         "name": "airoom",
         "title": "airoom",
         "tagline": "An open-source control room for your Claude Code agents",
@@ -994,15 +995,6 @@
         "published": "2026-11-24T17:21:56-08:00",
         "author": "Petrit Avdylaj",
         "tagline_zh": "适合您的 Claude Code 智能体的开源控制室"
-      },
-      {
-        "name": "Clary",
-        "title": "Clary",
-        "tagline": "iOS notifications in sender's own voice from WhatsApp & more",
-        "url": "https://www.producthunt.com/products/clary-2",
-        "published": "2026-11-24T16:47:25-08:00",
-        "author": "Vignesh Warar",
-        "tagline_zh": "来自 WhatsApp 等的 iOS 通知以发件人自己的声音发送"
       },
       {
         "name": "gpyou",
@@ -1032,24 +1024,6 @@
         "tagline_zh": "运行 100 个 Claude Code 或 Codex 会话，例如 5"
       },
       {
-        "name": "Bifura",
-        "title": "Bifura",
-        "tagline": "See your website the way AI agents do",
-        "url": "https://www.producthunt.com/products/bifura",
-        "published": "2026-11-24T07:04:58-08:00",
-        "author": "Konrad Pacula",
-        "tagline_zh": "以AI 智能体的方式查看您的网站"
-      },
-      {
-        "name": "QA.tech MCP",
-        "title": "QA.tech MCP",
-        "tagline": "Verify every change from your IDE with QA agents",
-        "url": "https://www.producthunt.com/products/qa-tech",
-        "published": "2026-11-24T06:28:22-08:00",
-        "author": "fmerian",
-        "tagline_zh": "使用 QA 智能体验证 IDE 中的每项更改"
-      },
-      {
         "name": "gutcheck",
         "title": "gutcheck",
         "tagline": "Check your gut against the internet, inside Claude Code",
@@ -1057,6 +1031,24 @@
         "published": "2026-11-24T01:46:30-08:00",
         "author": "Eshan Jain",
         "tagline_zh": "在 Claude Code 内部通过互联网检查您的直觉"
+      },
+      {
+        "name": "Bobble.do",
+        "title": "Bobble.do",
+        "tagline": "Every Mac deserves its own bobblehead",
+        "url": "https://www.producthunt.com/products/bobble-do",
+        "published": "2026-11-23T14:37:57-08:00",
+        "author": "Matt Woodhams",
+        "tagline_zh": "每台 Mac 都值得拥有自己的摇头娃娃"
+      },
+      {
+        "name": "GLM-5.4",
+        "title": "GLM-5.4",
+        "tagline": "Z.ai's first loop transformer, built for coding",
+        "url": "https://www.producthunt.com/products/z-ai",
+        "published": "2026-11-23T02:05:45-08:00",
+        "author": "Rohan Chaubey",
+        "tagline_zh": "Z.ai 的第一个循环变压器，专为编码而设计"
       },
       {
         "name": "Pushary Calls",
@@ -1077,13 +1069,13 @@
         "tagline_zh": "保存来自任何应用程序的突出显示文本，然后向 AI 询问相关信息"
       },
       {
-        "name": "Watch Reader",
-        "title": "Watch Reader",
-        "tagline": "Books and articles, read aloud on your Apple Watch",
-        "url": "https://www.producthunt.com/products/watch-reader",
-        "published": "2026-11-22T00:47:07-08:00",
-        "author": "Jonathon Lau",
-        "tagline_zh": "书籍和文章，在 Apple Watch 上朗读"
+        "name": "AdsGroom",
+        "title": "AdsGroom",
+        "tagline": "Launch Meta & Google Search Ads with AI",
+        "url": "https://www.producthunt.com/products/adsgroom",
+        "published": "2026-11-18T06:11:54-08:00",
+        "author": "Peiyao Qiu",
+        "tagline_zh": "利用 AI 启动元广告和 Google 搜索广告"
       },
       {
         "name": "Microsoft-Decision-1.1",
@@ -1102,6 +1094,15 @@
         "published": "2026-11-17T06:48:21-08:00",
         "author": "fmerian",
         "tagline_zh": "用于分析的开源 Datadog"
+      },
+      {
+        "name": "ContentIn for Agents",
+        "title": "ContentIn for Agents",
+        "tagline": "Schedule LinkedIn posts from Claude or ChatGPT, free",
+        "url": "https://www.producthunt.com/products/contentin",
+        "published": "2026-11-14T02:37:22-08:00",
+        "author": "Sebastian Kinz|inger",
+        "tagline_zh": "免费从 Claude 或 ChatGPT 安排 LinkedIn 帖子"
       },
       {
         "name": "RetainIQ",
@@ -1143,16 +1144,16 @@
     "note": "Product Hunt 公共订阅源只提供发布信息，不提供票数；按发布时间排序。"
   },
   "huggingface": {
-    "fetched_at": "2026-11-29T04:33:17+00:00",
+    "fetched_at": "2026-11-29T20:25:28+00:00",
     "url": "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=24",
     "items": [
       {
         "id": "thinkingmachines/Inkling-2-Mini",
         "name": "thinkingmachines/Inkling-2-Mini",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-        "downloads": 177012,
-        "likes": 6626,
-        "trending_score": 829,
+        "downloads": 211843,
+        "likes": 6738,
+        "trending_score": 1419,
         "pipeline": "image-text-to-text",
         "library": "transformers",
         "tags": [
@@ -1168,33 +1169,12 @@
         "created_at": "2026-11-17T00:26:57.000Z"
       },
       {
-        "id": "unsloth/Inkling-2-Mini-GGUF",
-        "name": "unsloth/Inkling-2-Mini-GGUF",
-        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-        "downloads": 3621301,
-        "likes": 1693,
-        "trending_score": 744,
-        "pipeline": "image-text-to-text",
-        "library": null,
-        "tags": [
-          "gguf",
-          "conversational",
-          "image-text-to-text",
-          "moe",
-          "unsloth",
-          "base_model:thinkingmachines/Inkling-2-Mini",
-          "base_model:quantized:thinkingmachines/Inkling-2-Mini",
-          "license:apache-2.0"
-        ],
-        "created_at": "2026-11-20T13:09:48.000Z"
-      },
-      {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "downloads": 473980,
-        "likes": 743,
-        "trending_score": 611,
+        "downloads": 554366,
+        "likes": 843,
+        "trending_score": 682,
         "pipeline": "text-generation",
         "library": "llama.cpp",
         "tags": [
@@ -1210,12 +1190,33 @@
         "created_at": "2026-11-24T16:32:20.000Z"
       },
       {
+        "id": "unsloth/Inkling-2-Mini-GGUF",
+        "name": "unsloth/Inkling-2-Mini-GGUF",
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "downloads": 3926671,
+        "likes": 1748,
+        "trending_score": 629,
+        "pipeline": "image-text-to-text",
+        "library": null,
+        "tags": [
+          "gguf",
+          "conversational",
+          "image-text-to-text",
+          "moe",
+          "unsloth",
+          "base_model:thinkingmachines/Inkling-2-Mini",
+          "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+          "license:apache-2.0"
+        ],
+        "created_at": "2026-11-20T13:09:48.000Z"
+      },
+      {
         "id": "SulphurAI/Sulphur-3",
         "name": "SulphurAI/Sulphur-3",
         "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-        "downloads": 759937,
-        "likes": 1460,
-        "trending_score": 548,
+        "downloads": 888085,
+        "likes": 1513,
+        "trending_score": 523,
         "pipeline": null,
         "library": "minimax-h3",
         "tags": [
@@ -1228,54 +1229,12 @@
         "created_at": "2026-10-31T20:31:01.000Z"
       },
       {
-        "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "downloads": 1297386,
-        "likes": 1106,
-        "trending_score": 413,
-        "pipeline": "image-text-to-text",
-        "library": null,
-        "tags": [
-          "gguf",
-          "llama.cpp",
-          "inkling2",
-          "uncensored",
-          "lora",
-          "image-text-to-text",
-          "base_model:thinkingmachines/Inkling-2-Mini",
-          "base_model:adapter:thinkingmachines/Inkling-2-Mini"
-        ],
-        "created_at": "2026-11-20T20:42:23.000Z"
-      },
-      {
-        "id": "inworld/voice-isolator",
-        "name": "inworld/voice-isolator",
-        "url": "https://huggingface.co/inworld/voice-isolator",
-        "downloads": 22810,
-        "likes": 1056,
-        "trending_score": 376,
-        "pipeline": "audio-to-audio",
-        "library": "inworld-voice-isolation",
-        "tags": [
-          "inworld-voice-isolation",
-          "audio",
-          "speech",
-          "speech-enhancement",
-          "speech-denoising",
-          "noise-suppression",
-          "voice-isolation",
-          "48khz"
-        ],
-        "created_at": "2026-11-14T02:14:35.000Z"
-      },
-      {
         "id": "Lightricks/LTX-2.5",
         "name": "Lightricks/LTX-2.5",
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
-        "downloads": 3088512,
-        "likes": 13863,
-        "trending_score": 333,
+        "downloads": 3063511,
+        "likes": 13960,
+        "trending_score": 344,
         "pipeline": "image-to-video",
         "library": "diffusion-single-file",
         "tags": [
@@ -1291,33 +1250,33 @@
         "created_at": "2026-07-23T07:55:24.000Z"
       },
       {
-        "id": "llamaindex/OCRia-nano-1",
-        "name": "llamaindex/OCRia-nano-1",
-        "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-        "downloads": 9982,
-        "likes": 413,
-        "trending_score": 290,
-        "pipeline": "image-to-text",
-        "library": "liteparse",
+        "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "downloads": 1470331,
+        "likes": 1152,
+        "trending_score": 324.09999999999997,
+        "pipeline": "image-text-to-text",
+        "library": null,
         "tags": [
-          "liteparse",
-          "onnx",
-          "ocr",
-          "pdf",
-          "markdown",
-          "document-parsing",
-          "tables",
-          "layout"
+          "gguf",
+          "llama.cpp",
+          "inkling2",
+          "uncensored",
+          "lora",
+          "image-text-to-text",
+          "base_model:thinkingmachines/Inkling-2-Mini",
+          "base_model:adapter:thinkingmachines/Inkling-2-Mini"
         ],
-        "created_at": "2026-11-03T21:44:40.000Z"
+        "created_at": "2026-11-20T20:42:23.000Z"
       },
       {
         "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
         "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
         "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "downloads": 97896,
-        "likes": 370,
-        "trending_score": 284,
+        "downloads": 139677,
+        "likes": 417,
+        "trending_score": 307,
         "pipeline": "text-generation",
         "library": "gguf",
         "tags": [
@@ -1333,33 +1292,33 @@
         "created_at": "2026-11-26T13:01:01.000Z"
       },
       {
-        "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-        "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
-        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-        "downloads": 2042,
-        "likes": 394,
-        "trending_score": 274,
-        "pipeline": "text-to-image",
-        "library": "transformers",
+        "id": "llamaindex/OCRia-nano-1",
+        "name": "llamaindex/OCRia-nano-1",
+        "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+        "downloads": 12632,
+        "likes": 453,
+        "trending_score": 303,
+        "pipeline": "image-to-text",
+        "library": "liteparse",
         "tags": [
-          "transformers",
-          "safetensors",
-          "nemotron_h",
-          "text-generation",
-          "nvidia",
-          "nemotron",
-          "image-generation",
-          "nvidia-license"
+          "liteparse",
+          "onnx",
+          "ocr",
+          "pdf",
+          "markdown",
+          "document-parsing",
+          "tables",
+          "layout"
         ],
-        "created_at": "2026-09-24T21:13:25.000Z"
+        "created_at": "2026-11-03T21:44:40.000Z"
       },
       {
         "id": "kandinskylab/Kandinsky-ImageSR-2.0",
         "name": "kandinskylab/Kandinsky-ImageSR-2.0",
         "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-        "downloads": 974,
-        "likes": 296,
-        "trending_score": 232,
+        "downloads": 1744,
+        "likes": 386,
+        "trending_score": 294,
         "pipeline": "image-to-image",
         "library": "diffusers",
         "tags": [
@@ -1375,12 +1334,54 @@
         "created_at": "2026-11-24T08:51:19.000Z"
       },
       {
+        "id": "inworld/voice-isolator",
+        "name": "inworld/voice-isolator",
+        "url": "https://huggingface.co/inworld/voice-isolator",
+        "downloads": 25148,
+        "likes": 1087,
+        "trending_score": 157,
+        "pipeline": "audio-to-audio",
+        "library": "inworld-voice-isolation",
+        "tags": [
+          "inworld-voice-isolation",
+          "audio",
+          "speech",
+          "speech-enhancement",
+          "speech-denoising",
+          "noise-suppression",
+          "voice-isolation",
+          "48khz"
+        ],
+        "created_at": "2026-11-14T02:14:35.000Z"
+      },
+      {
+        "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+        "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "downloads": 2331,
+        "likes": 439,
+        "trending_score": 145,
+        "pipeline": "text-to-image",
+        "library": "transformers",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "nemotron_h",
+          "text-generation",
+          "nvidia",
+          "nemotron",
+          "image-generation",
+          "nvidia-license"
+        ],
+        "created_at": "2026-09-24T21:13:25.000Z"
+      },
+      {
         "id": "apple/DepthPro2",
         "name": "apple/DepthPro2",
         "url": "https://huggingface.co/apple/DepthPro2",
         "downloads": 0,
-        "likes": 1394,
-        "trending_score": 152,
+        "likes": 1424,
+        "trending_score": 135.5,
         "pipeline": "depth-estimation",
         "library": "depth-pro-2",
         "tags": [
@@ -1399,9 +1400,9 @@
         "id": "baidu/ERNIE-5.5-Flash-Preview",
         "name": "baidu/ERNIE-5.5-Flash-Preview",
         "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-        "downloads": 3585,
-        "likes": 432,
-        "trending_score": 119.5,
+        "downloads": 4711,
+        "likes": 465,
+        "trending_score": 123,
         "pipeline": "text-generation",
         "library": "transformers",
         "tags": [
@@ -1420,9 +1421,9 @@
         "id": "strata-engine/Inkling-2-Mini-Strata",
         "name": "strata-engine/Inkling-2-Mini-Strata",
         "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
-        "downloads": 5018,
-        "likes": 353,
-        "trending_score": 119,
+        "downloads": 5571,
+        "likes": 385,
+        "trending_score": 115,
         "pipeline": "image-text-to-text",
         "library": null,
         "tags": [
@@ -1438,33 +1439,12 @@
         "created_at": "2026-11-21T18:46:06.000Z"
       },
       {
-        "id": "Qwen/Qwen3.8-27B",
-        "name": "Qwen/Qwen3.8-27B",
-        "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-        "downloads": 5595700,
-        "likes": 22004,
-        "trending_score": 111.5,
-        "pipeline": "image-text-to-text",
-        "library": "transformers",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3_5",
-          "image-text-to-text",
-          "conversational",
-          "license:apache-2.0",
-          "eval-results",
-          "endpoints_compatible"
-        ],
-        "created_at": "2026-08-05T08:22:59.000Z"
-      },
-      {
         "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
         "name": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
         "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
-        "downloads": 22971,
-        "likes": 380,
-        "trending_score": 109.5,
+        "downloads": 25915,
+        "likes": 410,
+        "trending_score": 114,
         "pipeline": "text-generation",
         "library": "gguf",
         "tags": [
@@ -1480,33 +1460,33 @@
         "created_at": "2026-11-23T05:14:32.000Z"
       },
       {
-        "id": "ai-sage/GigaChat4-708B-A41B",
-        "name": "ai-sage/GigaChat4-708B-A41B",
-        "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
-        "downloads": 644,
-        "likes": 146,
-        "trending_score": 109,
-        "pipeline": "text-generation",
-        "library": null,
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen/Qwen3.8-27B",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "downloads": 5507087,
+        "likes": 22061,
+        "trending_score": 109.5,
+        "pipeline": "image-text-to-text",
+        "library": "transformers",
         "tags": [
+          "transformers",
           "safetensors",
-          "gigachat4",
-          "instruct",
-          "fp8",
-          "moe",
-          "multilingual",
-          "long-context",
-          "conversational"
+          "qwen3_5",
+          "image-text-to-text",
+          "conversational",
+          "license:apache-2.0",
+          "eval-results",
+          "endpoints_compatible"
         ],
-        "created_at": "2026-11-20T12:15:30.000Z"
+        "created_at": "2026-08-05T08:22:59.000Z"
       },
       {
         "id": "inclusionAI/Ling-3.2-air",
         "name": "inclusionAI/Ling-3.2-air",
         "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
-        "downloads": 2797,
-        "likes": 331,
-        "trending_score": 104,
+        "downloads": 3077,
+        "likes": 362,
+        "trending_score": 109,
         "pipeline": null,
         "library": null,
         "tags": [
@@ -1525,8 +1505,8 @@
         "name": "sand-ai/MAGI-2-preview",
         "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
         "downloads": 0,
-        "likes": 420,
-        "trending_score": 97.5,
+        "likes": 457,
+        "trending_score": 102.5,
         "pipeline": "image-text-to-video",
         "library": null,
         "tags": [
@@ -1542,33 +1522,12 @@
         "created_at": "2026-08-03T12:34:20.000Z"
       },
       {
-        "id": "facebook/sam-3d-body-dinov3",
-        "name": "facebook/sam-3d-body-dinov3",
-        "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
-        "downloads": 22313,
-        "likes": 2233,
-        "trending_score": 96.5,
-        "pipeline": null,
-        "library": "sam-3d-body",
-        "tags": [
-          "sam-3d-body",
-          "sam-3d",
-          "3d-human-mesh-recovery",
-          "human-pose-estimation",
-          "meta",
-          "en",
-          "license:other",
-          "region:us"
-        ],
-        "created_at": "2025-11-17T18:44:24.000Z"
-      },
-      {
         "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
         "name": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
         "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-        "downloads": 39569,
-        "likes": 287,
-        "trending_score": 88.5,
+        "downloads": 43939,
+        "likes": 315,
+        "trending_score": 91,
         "pipeline": "image-text-to-text",
         "library": "gguf",
         "tags": [
@@ -1584,12 +1543,75 @@
         "created_at": "2026-11-20T01:27:15.000Z"
       },
       {
+        "id": "higurashi-ai/Haru-4B",
+        "name": "higurashi-ai/Haru-4B",
+        "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+        "downloads": 11803,
+        "likes": 1207,
+        "trending_score": 90,
+        "pipeline": "audio-to-audio",
+        "library": null,
+        "tags": [
+          "safetensors",
+          "haru",
+          "speech",
+          "full-duplex",
+          "speech-to-speech",
+          "audio-to-audio",
+          "en",
+          "es"
+        ],
+        "created_at": "2026-11-12T11:05:59.000Z"
+      },
+      {
+        "id": "inclusionAI/Ming-Image-0.2-Design",
+        "name": "inclusionAI/Ming-Image-0.2-Design",
+        "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+        "downloads": 923,
+        "likes": 282,
+        "trending_score": 90,
+        "pipeline": "text-to-image",
+        "library": "custom",
+        "tags": [
+          "custom",
+          "diffusers",
+          "safetensors",
+          "bailingmm_moe_v2_lite",
+          "text-to-image",
+          "image-generation",
+          "graphic-design",
+          "text-rendering"
+        ],
+        "created_at": "2026-11-25T04:02:44.000Z"
+      },
+      {
+        "id": "facebook/sam-3d-body-dinov3",
+        "name": "facebook/sam-3d-body-dinov3",
+        "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+        "downloads": 22652,
+        "likes": 2296,
+        "trending_score": 89.5,
+        "pipeline": null,
+        "library": "sam-3d-body",
+        "tags": [
+          "sam-3d-body",
+          "sam-3d",
+          "3d-human-mesh-recovery",
+          "human-pose-estimation",
+          "meta",
+          "en",
+          "license:other",
+          "region:us"
+        ],
+        "created_at": "2025-11-17T18:44:24.000Z"
+      },
+      {
         "id": "black-forest-labs/flux-3-image-klein-comfy",
         "name": "black-forest-labs/flux-3-image-klein-comfy",
         "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-        "downloads": 830099,
-        "likes": 4850,
-        "trending_score": 86.5,
+        "downloads": 827872,
+        "likes": 4906,
+        "trending_score": 81.5,
         "pipeline": "image-to-image",
         "library": "diffusion-single-file",
         "tags": [
@@ -1605,52 +1627,31 @@
         "created_at": "2026-10-14T12:00:13.000Z"
       },
       {
-        "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-        "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-        "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-        "downloads": 636548,
-        "likes": 1102,
-        "trending_score": 81.5,
-        "pipeline": "text-to-image",
-        "library": "diffusers",
+        "id": "facebook/sam3",
+        "name": "facebook/sam3",
+        "url": "https://huggingface.co/facebook/sam3",
+        "downloads": 1675720,
+        "likes": 8517,
+        "trending_score": 76.5,
+        "pipeline": "mask-generation",
+        "library": "transformers",
         "tags": [
-          "diffusers",
+          "transformers",
           "safetensors",
-          "gguf",
-          "qwen-image",
-          "qwen-image-2.1",
-          "text-to-image",
-          "image-editing",
-          "fp8"
+          "sam3_video",
+          "feature-extraction",
+          "sam3",
+          "mask-generation",
+          "en",
+          "license:other"
         ],
-        "created_at": "2026-11-03T16:13:25.000Z"
-      },
-      {
-        "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-        "name": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-        "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-        "downloads": 1956180,
-        "likes": 4515,
-        "trending_score": 79.5,
-        "pipeline": "image-text-to-text",
-        "library": null,
-        "tags": [
-          "gguf",
-          "unsloth",
-          "fine tune",
-          "heretic",
-          "uncensored",
-          "abliterated",
-          "ara",
-          "MTP GGUF Quants"
-        ],
-        "created_at": "2026-09-01T07:01:09.000Z"
+        "created_at": "2025-11-07T05:17:48.000Z"
       }
     ],
     "note": "Hugging Face 热度分为平台热度信号，不等于商业收入。"
   },
   "lean": {
-    "fetched_at": "2026-11-29T04:33:18+00:00",
+    "fetched_at": "2026-11-29T20:25:29+00:00",
     "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1vMlwTJ8_Lty161T73uwnMzVxb48XzHxz9aPNla5OgCjd2yJ0HMfxEHGSv1OsyGOarWUYDcsJZfmk/pub?gid=0&single=true&output=csv",
     "via": "google",
     "count": 72,
@@ -1658,7 +1659,7 @@
   },
   "lean_extra": {
     "opu": {
-      "fetched_at": "2026-11-29T04:33:18+00:00",
+      "fetched_at": "2026-11-29T20:25:29+00:00",
       "url": "https://www.onepersonunicorn.co/",
       "items": [
         {
@@ -1773,7 +1774,7 @@
       "note": "One Person Unicorn：团队 ≤10 人，ARR 主要为自报/创始人提交，非全部独立核实。"
     },
     "vv": {
-      "fetched_at": "2026-11-29T04:33:19+00:00",
+      "fetched_at": "2026-11-29T20:25:29+00:00",
       "url": "https://www.verticalvelocity.co/",
       "items": [
         {
