@@ -997,5 +997,7 @@
   "Accessibility risk scan & AI agent readiness, in 5 minutes": "5 分钟内可访问性风险扫描和 AI 智能体准备就绪",
   "A shared memory for all your companies agents.": "为您公司所有智能体提供共享记忆。",
   "AI that works for every role": "适用于各种角色的AI",
-  "Every model and tool your agents need": "您的智能体所需的每个模型和工具"
+  "Every model and tool your agents need": "您的智能体所需的每个模型和工具",
+  "Autonomous Hacking Agent for Red Team": "红队自主黑客智能体",
+  "Turn Claude / Codex sub into an app builder like lovable": "将 Claude / Codex sub 变成像 lovable 一样的应用程序构建器"
 }
