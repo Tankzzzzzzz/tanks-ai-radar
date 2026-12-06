@@ -999,5 +999,21 @@
   "AI that works for every role": "适用于各种角色的AI",
   "Every model and tool your agents need": "您的智能体所需的每个模型和工具",
   "Autonomous Hacking Agent for Red Team": "红队自主黑客智能体",
-  "Turn Claude / Codex sub into an app builder like lovable": "将 Claude / Codex sub 变成像 lovable 一样的应用程序构建器"
+  "Turn Claude / Codex sub into an app builder like lovable": "将 Claude / Codex sub 变成像 lovable 一样的应用程序构建器",
+  "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编程智能体生成匹配的 UI。",
+  "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.": "任何消费类硬件上的大AI模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。",
+  "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.": "用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+  "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理",
+  "A guide on how to use the Figma MCP server": "Figma MCP服务器使用指南",
+  "Run multiple Claude accounts at once": "一次运行多个Claude账户",
+  "Open 4B/8B vision-language models with 3D grounding": "具有 3D 基础的开放 4B/8B 视觉语言模型",
+  "A calm, accessible workspace for writing, research & AI": "一个适合写作、研究和AI的平静、方便的工作空间",
+  "Check if your website uses post-quantum TLS": "检查您的网站是否使用后量子 TLS",
+  "AI assistant with its own phone, so you can put yours down": "自带手机的AI助手，让你爱不释手",
+  "Meeting memory for you, your team and your AI agents": "为您、您的团队和 AI 智能体提供会议记忆",
+  "The video editor for humans and AI agents": "适用于人类和AI 智能体的视频编辑器",
+  "Wispr Flow's new speech model, 10x bigger than Canto-1": "Wispr Flow 的新语音模型，比 Canto-1 大 10 倍",
+  "Turn GTA VI streams into clips people replay": "将 GTA VI 流转为人们重播的剪辑",
+  "Connect any AI assistant to ROOTKey, with your permissions": "使用您的权限将任何 AI 助手连接到 ROOTKey",
+  "Content, marketing and sales on autopilot": "自动驾驶仪上的内容、营销和销售"
 }
