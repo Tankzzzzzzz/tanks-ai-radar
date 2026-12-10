@@ -1723,6 +1723,40 @@
   },
   {
     "rank": 49,
+    "name": "LiteLLM",
+    "desc": "AI Gateway / LLM Control Layer",
+    "loc": "San Francisco",
+    "rev": 25000000.0,
+    "emp": 29,
+    "rpe": 862068.9655172414,
+    "profit": false,
+    "fund": 24700000.0,
+    "val": null,
+    "vpe": null,
+    "founded": "2023",
+    "foundedNum": 2023,
+    "snap": "Dec 2026",
+    "snapAge": 0,
+    "src": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
+    "months": null,
+    "category": "其他",
+    "descZh": "AI Gateway / LLM Control Layer",
+    "value": "待补充：AI Gateway / LLM Control Layer",
+    "model": "调研资料待补充。",
+    "moat": "调研资料待补充。",
+    "progress": "调研资料待补充。",
+    "confidence": "low",
+    "website": "",
+    "github": "",
+    "searchTerm": "LiteLLM",
+    "status": "",
+    "statusLong": "",
+    "sources": [
+      "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing"
+    ]
+  },
+  {
+    "rank": 50,
     "name": "AKOOL",
     "desc": "AI Video Generation",
     "loc": "Santa Clara",
@@ -1757,7 +1791,7 @@
     ]
   },
   {
-    "rank": 50,
+    "rank": 51,
     "name": "Clipto",
     "desc": "On-device AI Media Search",
     "loc": "San Francisco",
@@ -1791,7 +1825,7 @@
     ]
   },
   {
-    "rank": 51,
+    "rank": 52,
     "name": "Shortcut",
     "desc": "AI Spreadsheet Agent",
     "loc": "San Francisco",
@@ -1828,7 +1862,7 @@
     ]
   },
   {
-    "rank": 52,
+    "rank": 53,
     "name": "GPTZero",
     "desc": "AI Detector",
     "loc": "New York",
@@ -1864,7 +1898,7 @@
     ]
   },
   {
-    "rank": 53,
+    "rank": 54,
     "name": "Praktika.ai",
     "desc": "AI Avatars for Learning",
     "loc": "Remote",
@@ -1900,7 +1934,7 @@
     ]
   },
   {
-    "rank": 54,
+    "rank": 55,
     "name": "Turbo AI",
     "desc": "AI Note-Taking & Study Assistant",
     "loc": "Los Angeles",
@@ -1935,7 +1969,7 @@
     ]
   },
   {
-    "rank": 55,
+    "rank": 56,
     "name": "Blacksmith",
     "desc": "AI Native CI/CD + Code Fixing",
     "loc": "San Francisco",
@@ -1969,7 +2003,7 @@
     ]
   },
   {
-    "rank": 56,
+    "rank": 57,
     "name": "Humyn Labs",
     "desc": "Human Data Infrastructure for Physical AI",
     "loc": "San Francisco",
@@ -2005,7 +2039,7 @@
     ]
   },
   {
-    "rank": 57,
+    "rank": 58,
     "name": "Creati",
     "desc": "AI Image Generation",
     "loc": "San Francisco",
@@ -2040,7 +2074,7 @@
     ]
   },
   {
-    "rank": 58,
+    "rank": 59,
     "name": "Sela",
     "desc": "AI Voice Agents for Mortgage Sales",
     "loc": "San Francisco",
@@ -2075,7 +2109,7 @@
     ]
   },
   {
-    "rank": 59,
+    "rank": 60,
     "name": "Latitude",
     "desc": "AI Games",
     "loc": "Utah",
@@ -2109,7 +2143,7 @@
     ]
   },
   {
-    "rank": 60,
+    "rank": 61,
     "name": "SubMagic",
     "desc": "AI Video Shorts",
     "loc": "Paris",
@@ -2144,7 +2178,7 @@
     ]
   },
   {
-    "rank": 61,
+    "rank": 62,
     "name": "Jobright",
     "desc": "AI Job Search",
     "loc": "San Francisco",
@@ -2180,7 +2214,7 @@
     ]
   },
   {
-    "rank": 62,
+    "rank": 63,
     "name": "GrowthX",
     "desc": "AI Powered Growth",
     "loc": "San Francisco",
@@ -2216,7 +2250,7 @@
     ]
   },
   {
-    "rank": 63,
+    "rank": 64,
     "name": "Chatbase",
     "desc": "AI Customer Support",
     "loc": "Remote",
@@ -2252,7 +2286,7 @@
     ]
   },
   {
-    "rank": 64,
+    "rank": 65,
     "name": "Jenni.ai",
     "desc": "AI for Writing",
     "loc": "Remote",
@@ -2288,7 +2322,7 @@
     ]
   },
   {
-    "rank": 65,
+    "rank": 66,
     "name": "Hedra",
     "desc": "AI Character Video Generation",
     "loc": "San Francisco",
@@ -2325,7 +2359,7 @@
     ]
   },
   {
-    "rank": 66,
+    "rank": 67,
     "name": "Conversion",
     "desc": "AI Marketing",
     "loc": "San Francisco",
@@ -2360,7 +2394,7 @@
     ]
   },
   {
-    "rank": 67,
+    "rank": 68,
     "name": "Pump.co",
     "desc": "AI Cloud Cost Optimization",
     "loc": "San Francisco",
@@ -2395,7 +2429,7 @@
     ]
   },
   {
-    "rank": 68,
+    "rank": 69,
     "name": "FyxerAI",
     "desc": "AI Executive Assistant",
     "loc": "London",
@@ -2431,7 +2465,7 @@
     ]
   },
   {
-    "rank": 69,
+    "rank": 70,
     "name": "Vapi",
     "desc": "AI Voice API",
     "loc": "San Francisco",
@@ -2466,7 +2500,7 @@
     ]
   },
   {
-    "rank": 70,
+    "rank": 71,
     "name": "Recall.ai",
     "desc": "API for Video Conferences",
     "loc": "San Francisco",
@@ -2501,7 +2535,7 @@
     ]
   },
   {
-    "rank": 71,
+    "rank": 72,
     "name": "Haven",
     "desc": "AI Accounting & Finance",
     "loc": "New York",
@@ -2536,7 +2570,7 @@
     ]
   },
   {
-    "rank": 72,
+    "rank": 73,
     "name": "Icon",
     "desc": "AI Ad Maker",
     "loc": "New York",
@@ -2573,7 +2607,7 @@
     ]
   },
   {
-    "rank": 73,
+    "rank": 74,
     "name": "Gumloop",
     "desc": "AI Automation Framework",
     "loc": "Vancouver",
