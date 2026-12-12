@@ -1153,5 +1153,19 @@
   "Find, remix, and share what people make with Claude": "查找、重新混合并分享人们使用 Claude 制作的作品",
   "TTS for voice agents native in 14+ languages all": "TTS 用于语音智能体，支持 14 种以上语言",
   "Headphones that turn silently mouthed words into AI prompts": "耳机将无声的言语变成AI提示",
-  "A compact AI model for coding and document agents": "用于编码和文档智能体的紧凑型AI模型"
+  "A compact AI model for coding and document agents": "用于编码和文档智能体的紧凑型AI模型",
+  "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 |跨平台成人内容客户端，涵盖图片、视频、asmr、小说和游戏资源；统一搜索、排名、阅读、播放、订阅、离线下载和隐私控制",
+  "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.": "ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
+  "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica": "在聊天中工作的 AI 智能体 - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram /WeChat(企业微信、企微智能机器人、公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.与 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica 集成",
+  "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.": "封闭式AI机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何智能体、任何模型、任何工具。",
+  "Your pet cat with superpowers": "你的宠物猫拥有超能力",
+  "OpenAI's new flagship that sees, hears and works for hours": "OpenAI 的新旗舰，可观看、聆听和工作数小时",
+  "The to-do list for your AI agents": "AI 智能体的待办事项列表",
+  "AI sales agent: finds customers, runs demos, closes deals": "AI销售智能体：寻找客户、运行演示、完成交易",
+  "Your proactive AI agent for email and message": "您的电子邮件和消息的主动AI 智能体",
+  "Proactive AI agent for work": "主动式 AI 工作智能体",
+  "Buying signals, right in your CRM.": "购买信号就在您的 CRM 中。",
+  "Find a time that works for everyone, right in the chat": "在聊天中找到适合每个人的时间",
+  "AWS's two-chip inference system for faster token output": "AWS 的两芯片推理系统可实现更快的令牌输出",
+  "Schedule social media inside ChatGPT and Claude": "在 ChatGPT 和 Claude 内安排社交媒体"
 }
