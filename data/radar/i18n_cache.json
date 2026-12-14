@@ -1180,5 +1180,8 @@
   "Google's open health AI model that runs on a phone": "谷歌在手机上运行的开放健康AI模型",
   "A shared folder for your team and your AI agents": "您的团队和 AI 智能体的共享文件夹",
   "The all-in-one AI CRM for growth": "促进增长的一体化 AI CRM",
-  "Copy any website's design, fonts, colors and assets": "复制任何网站的设计、字体、颜色和资源"
+  "Copy any website's design, fonts, colors and assets": "复制任何网站的设计、字体、颜色和资源",
+  "Hundreds of models & providers. One command to find what runs on your hardware.": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
+  "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.": "Shannon 是一位适用于 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
+  "Expert AI agents that verify every mobile release": "验证每个移动版本的专家AI 智能体"
 }
