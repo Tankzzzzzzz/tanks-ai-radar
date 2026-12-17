@@ -1248,5 +1248,11 @@
   "A calm inbox that works, for you": "适合您的平静收件箱",
   "Run your coding agents in cloud workspaces": "在云工作区中运行您的编程智能体",
   "AI creative engine for video ads": "视频广告AI创意引擎",
-  "Create and score ads before you spend a dollar": "在花费一美元之前创建广告并评分"
+  "Create and score ads before you spend a dollar": "在花费一美元之前创建广告并评分",
+  "from vibe coding to agentic engineering - practice makes claude perfect": "从氛围编码到智能体工程 - 实践使克劳德变得完美",
+  "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.": "用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带热重载功能的调试器、CPU 和内存分析器、适用于 Avalonia 和 WPF 的 XAML 工具以及用于编程智能体的 MCP 服务器。",
+  "Community maintained hardware plugin for vLLM on Huawei Ascend": "社区维护的华为 Ascend 上 vLLM 的硬件插件",
+  "Open-source Skydive alternative for Windows and macOS": "适用于 Windows 和 macOS 的开源 Skydive 替代方案",
+  "Agents that join your call and do the work while you talk": "智能体加入您的通话并在您通话时完成工作",
+  "AI creative engine for video ads from real footage": "AI创意引擎，根据真实镜头制作视频广告"
 }
