@@ -1330,5 +1330,15 @@
   "Self-hosted document parsing that cuts LLM tokens by 40%": "自托管文档解析可将 LLM 代币减少 40%",
   "The design system your AI agent writes, checks and runs": "您的AI 智能体编写、检查和运行的设计系统",
   "Each GTM task as an AI tool": "每个 GTM 任务都是一个 AI 工具",
-  "Bring your AI agent (Instinct, Hermes etc) to the meeting": "带您的 AI 智能体（Instinct、Hermes 等）参加会议"
+  "Bring your AI agent (Instinct, Hermes etc) to the meeting": "带您的 AI 智能体（Instinct、Hermes 等）参加会议",
+  "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows": "用 Rust 编写的高性能编程智能体工具，专为重型多智能体开发工作流程而构建",
+  "A personal assistant that runs the AI on your own PC": "在您自己的 PC 上运行AI的个人助理",
+  "Talk to satellites. Track what’s really happening on Earth.": "与卫星交谈。追踪地球上真正发生的事情。",
+  "Test your AI agent in simulated Gmail, Slack and more": "在模拟 Gmail、Slack 等中测试您的 AI 智能体",
+  "Open-weight full-duplex voice agent with 77 ms latency": "具有 77 毫秒延迟的开放式全双工语音智能体",
+  "Your coding agents, in the MacBook notch": "您的编程智能体，在 MacBook 中",
+  "Your AI coding agents, in the Mac notch": "Mac 级别的 AI 编程智能体",
+  "Plan your day by asking Claude or ChatGPT": "通过询问 Claude 或 ChatGPT 来计划您的一天",
+  "Open-source compliance database for AI agents": "AI 智能体的开源合规性数据库",
+  "Small apps for big ideas": "小应用成就大创意"
 }
