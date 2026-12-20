@@ -1313,5 +1313,22 @@
   "Ship analytics to production, at the speed of agents": "以智能体的速度将分析交付到生产中",
   "Stop free trial abuse without asking users for a card": "停止免费试用而不向用户索要卡的滥用",
   "Talk on facetime with an AI that can see your screen": "与可以看到您屏幕的AI进行 Facetime 交谈",
-  "Get a ton of content scheduled, from one AI interview": "通过一次 AI 采访获取大量内容"
+  "Get a ton of content scheduled, from one AI interview": "通过一次 AI 采访获取大量内容",
+  "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
+  "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动化渗透测试、漏洞发现、错误赏金自动化和安全研究。将 LLM 与现实世界的进攻性安全功能无缝连接。",
+  "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的 3,823 多个可重复使用的 AI 智能体技能。 AAS Core 添加了本地目录发现、智能体拥有的选择和计划预览。 CLI、MCP 和插件。",
+  "\"Vibe-Trading: Your Personal Trading Agent\"": "“Vibe-Trading：您的个人交易智能体”",
+  "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm": "DeepSeek 4 Flash 和 PRO 本地推理引擎，适用于 Metal、CUDA 和 ROCm",
+  "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.": "AI 智能体用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识映像中，通过摘要固定它，将其安装在 MCP 本地，并证明使用了什么。本地优先、确定性、无需矢量数据库。",
+  "Protect your likeness from unauthorized AI avatar creation": "保护您的肖像免遭未经授权的AI头像创建",
+  "The coding agent that switches models mid-task": "在任务中切换模型的编程智能体",
+  "Meta's real-time voice model with 200+ preset voices": "Meta的实时语音模型，预设200多种语音",
+  "Swap your voice but keep your emotion and timing": "改变你的声音，但保持你的情绪和时机",
+  "Analytics, Evals & Gateway for AI Agent Users": "面向 AI 智能体用户的分析、评估和网关",
+  "A free status page for your site in seconds": "几秒钟内即可为您的网站提供免费状态页面",
+  "Open-weight 1M-context model with parallel tool execution": "具有并行工具执行的开放权重 1M 上下文模型",
+  "Self-hosted document parsing that cuts LLM tokens by 40%": "自托管文档解析可将 LLM 代币减少 40%",
+  "The design system your AI agent writes, checks and runs": "您的AI 智能体编写、检查和运行的设计系统",
+  "Each GTM task as an AI tool": "每个 GTM 任务都是一个 AI 工具",
+  "Bring your AI agent (Instinct, Hermes etc) to the meeting": "带您的 AI 智能体（Instinct、Hermes 等）参加会议"
 }
