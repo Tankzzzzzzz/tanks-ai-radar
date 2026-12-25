@@ -1409,5 +1409,17 @@
   "Open-weight 30B AI for local coding and agents": "用于本地编码和智能体的开放权重 30B AI",
   "Agentic video editor. Edit videos by just describing.": "智能体视频编辑器。只需描述即可编辑视频。",
   "Live AI tutors who talk, sketch & teach from your textbooks": "实时AI导师会根据教科书进行演讲、素描和教学",
-  "Claude artifacts as Home Screen apps on iPhone and Android": "Claude 在 iPhone 和 Android 上作为主屏幕应用程序"
+  "Claude artifacts as Home Screen apps on iPhone and Android": "Claude 在 iPhone 和 Android 上作为主屏幕应用程序",
+  "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+  "The best way to control Claude Code, Codex and more from any computer or phone": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
+  "Skills, prompts, and scripts used to build and reproduce Gemini model demos": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+  "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.": "一种轻量级沙箱工具，用于在操作系统级别对任意进程实施文件系统和网络限制，而无需容器。",
+  "A secure Python sandbox, written in Rust, for code written by AI.": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。",
+  "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]": "最快、最精简的AI网关。 Rust 核心与 Python SDK。以 OpenAI（或本机）格式调用 100 多个 LLM API，具有成本跟踪、护栏、负载平衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]",
+  "Talk to your Mac: it sees your screen and does the work": "与您的 Mac 对话：它会看到您的屏幕并完成工作",
+  "Run coding agents and bots in one open-source workspace": "在一个开源工作区中运行编程智能体和机器人",
+  "Give every coding agent its own copy of your cloud stack": "为每个编程智能体提供自己的云堆栈副本",
+  "Describe a game and Roblox builds it, right on your phone": "描述一个游戏，Roblox 就可以在您的手机上构建它",
+  "Teach your coding agent your design taste": "教你的编程智能体你的设计品味",
+  "An AI meeting assistant that acts on your next steps": "指导您下一步行动的AI会议助手"
 }
