@@ -1445,5 +1445,17 @@
   "One open-source memory for Claude, ChatGPT and Cursor": "一款适用于 Claude、ChatGPT 和 Cursor 的开源内存",
   "OpenAI's security model for exploits, patches and binaries": "OpenAI 的漏洞利用、补丁和二进制文件的安全模型",
   "Design, spec and hand off to code without leaving ChatGPT": "设计、规范并移交给代码，无需离开 ChatGPT",
-  "the agentic IDE that gets better every time you use it": "每次使用都会变得更好的智能体 IDE"
+  "the agentic IDE that gets better every time you use it": "每次使用都会变得更好的智能体 IDE",
+  "Robust Speech Recognition via Large-Scale Weak Supervision": "通过大规模弱监督实现鲁棒语音识别",
+  "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 智能体的隔离配置文件、智能体和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。",
+  "A Python framework for GPU-accelerated simulation, robotics, and machine learning.": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。",
+  "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.": "将智能体带到移动设备上。在云中大规模部署真实的 iPhone 和 Android 设备。",
+  "Walk into Hacker News and hear the comments out loud": "走进黑客新闻并听到大声的评论",
+  "AI with moving diagrams": "AI 与移动图表",
+  "Turn websites into typed API clients": "将网站变成类型化的 API 客户端",
+  "Run all your coding agents from one open source app": "从一个开源应用程序运行所有编程智能体",
+  "Watch a small robot learn to walk, live in your browser": "在浏览器中观看小机器人学习走路",
+  "Create realistic AI voices from a simple text description": "从简单的文本描述创建逼真的AI声音",
+  "Tencent's cost-efficient 220B model, 1M context, with vision": "腾讯高性价比220B模式，1M上下文，有愿景",
+  "Canva's rebuilt AI studio for image, video and audio": "Canva 重建的图像、视频和音频 AI 工作室"
 }
