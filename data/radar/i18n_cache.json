@@ -1467,5 +1467,22 @@
   "A whiteboard with an AI teacher that won’t think for you": "带有AI老师的白板不会为你思考",
   "From neural nets to production AI in 542 free lessons": "542 门免费课程，从神经网络到生产型AI",
   "Stress-test your store checkout with AI agents before launch": "在发布前使用AI 智能体对商店结账进行压力测试",
-  "Write, edit, format and distribute books in your voice": "用您的声音编写、编辑、格式化和分发书籍"
+  "Write, edit, format and distribute books in your voice": "用您的声音编写、编辑、格式化和分发书籍",
+  "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.": "渲染任何引擎：告诉你的AI要做什么。视频、动态图形、3D 和游戏（如 React 和 TypeScript）在您自己的 GPU 上渲染。 Rust + Bevy、macOS、Linux 和 Windows。",
+  "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.": "RAGFlow 是一个智能体本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。",
+  "Tiny animated SVG illustrations": "微小的动画 SVG 插图",
+  "AI-friendly browser-based motion design tool": "基于浏览器的AI友好运动设计工具",
+  "Open-source AI agent for secure computer automation": "用于安全计算机自动化的开源AI 智能体",
+  "StepFun’s coding agent for long-running tasks": "StepFun 用于长时间运行任务的编程智能体",
+  "Queue up Claude Code, close your laptop, go to bed": "排队Claude Code，关闭笔记本电脑，上床睡觉",
+  "Ask a product question, see who said it and where": "询问产品问题，看看是谁说的以及在哪里说的",
+  "Offline speech to text in 75 languages, about 35 MB a model": "75 种语言的离线语音转文本，每个模型约 35 MB",
+  "The video editor for Claude that makes finished reels": "用于制作成品卷轴的 Claude 视频编辑器",
+  "Let Claude sign in to websites and keep working for you": "让Claude登录网站并继续为您工作",
+  "See where every extracted value came from": "查看每个提取的值来自哪里",
+  "Design laser cut book nooks & wooden models": "设计激光切割书角和木制模型",
+  "Upload your last labs, get a cheaper retest plan": "上传您最近的实验，获得更便宜的重新测试计划",
+  "A fast security model that scores threats in one pass": "一种快速安全模型，可一次性对威胁进行评分",
+  "One workspace and shared memory for all your AI agents": "为所有 AI 智能体提供一个工作空间和共享内存",
+  "Self-hosted AI operating system for your team and agents": "适合您的团队和智能体的自托管AI操作系统"
 }
