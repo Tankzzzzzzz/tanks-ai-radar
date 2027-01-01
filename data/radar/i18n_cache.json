@@ -1496,5 +1496,14 @@
   "Share a live coding agent session with a link": "通过链接共享实时编程智能体会话",
   "Schedule recurring AI coding tasks in JetBrains IDEs": "在 JetBrains IDE 中安排重复的 AI 编码任务",
   "Coding-agent harnesses, adapted to control robots": "编程智能体线束，适用于控制机器人",
-  "Train open models with Claude Code, Codex, or any agent": "使用 Claude Code、Codex 或任何智能体训练开源模型"
+  "Train open models with Claude Code, Codex, or any agent": "使用 Claude Code、Codex 或任何智能体训练开源模型",
+  "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.": "一个开源的长期 SuperAgent 工具，用于研究、编码和创建。借助沙箱、内存、工具、技能、子智能体和消息网关，它可以处理可能需要几分钟到几小时的不同级别的任务。",
+  "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.": "渲染任何引擎：告诉你的AI要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。",
+  "🪓 An orchestration engine for background tasks, AI agents, and durable workflows": "🪓 用于后台任务、AI 智能体和持久工作流程的编排引擎",
+  "Create images, video and audio with local AI": "使用本地 AI 创建图像、视频和音频",
+  "Open source AI agents that find and fix security holes": "发现并修复安全漏洞的开源AI 智能体",
+  "Split any song into vocals, drums, bass and the rest": "将任何歌曲分成人声、鼓、贝斯和其余部分",
+  "Search 250M+ people directly in ChatGPT and Claude": "直接在 ChatGPT 和 Claude 中搜索超过 2.5 亿人",
+  "Turn a video into a moving 3D model": "将视频变成移动的 3D 模型",
+  "Build your own tools inside Notion by describing them": "通过描述在 Notion 中构建您自己的工具"
 }
